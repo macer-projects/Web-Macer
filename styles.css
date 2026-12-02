@@ -145,7 +145,8 @@ h1 {
 .card:focus-visible,
 .footer a:focus-visible,
 .fallback a:focus-visible,
-.mobile-note a:focus-visible {
+.mobile-note a:focus-visible,
+.search-hint a:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
   border-radius: 4px;
@@ -160,6 +161,18 @@ h1 {
 }
 
 .mobile-note a {
+  color: var(--accent);
+}
+
+.search-hint {
+  grid-column: 1 / -1;
+  font-size: 0.8rem;
+  color: var(--muted);
+  text-align: center;
+  padding: 0 0.5rem;
+}
+
+.search-hint a {
   color: var(--accent);
 }
 
