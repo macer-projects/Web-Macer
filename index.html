@@ -2,88 +2,136 @@
 <html lang="en">
 
 <head>
-  <title>MACER</title>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>MACER — electronic music</title>
+  <meta name="description"
+    content="MACER is the electronic music project of Tim Oberle. Album “Taking Calls like Waking up” out now on Spotify and Amazon Music. New releases Dawn Frequency, Neon Alarm and Sunrise Protocol coming soon." />
+  <link rel="canonical" href="https://macer.me/" />
+
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#eaf4f1" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0b1512" media="(prefers-color-scheme: dark)" />
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="MACER" />
+  <meta property="og:title" content="MACER — electronic music" />
+  <meta property="og:description"
+    content="Album “Taking Calls like Waking up” out now. New releases Dawn Frequency, Neon Alarm and Sunrise Protocol coming soon." />
+  <meta property="og:url" content="https://macer.me/" />
+  <meta property="og:image" content="https://macer.me/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="A mint-green keyboard floating in a pastel sky" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="de_DE" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="MACER — electronic music" />
+  <meta name="twitter:description"
+    content="Album “Taking Calls like Waking up” out now. New releases Dawn Frequency, Neon Alarm and Sunrise Protocol coming soon." />
+  <meta name="twitter:image" content="https://macer.me/og-image.jpg" />
+
   <link rel="stylesheet" href="styles.css" />
-
-  <style>
-    body {
-      background-image: url(background.jpg);
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
-    }
-  </style>
-
 </head>
 
 <body>
   <main>
-    <div class="profile">
-
-      <!--<div class="avatar">TO</div> -->
-
+    <header class="profile">
       <h1>MACER</h1>
-      <p class="bio">Call and Waking up</p>
-    </div>
+      <p class="bio">Electronic music by Tim Oberle.</p>
+      <p class="release">
+        <span class="lang-en">Album <cite>Taking Calls like Waking up</cite> — out now.</span>
+        <span class="lang-de" lang="de">Album <cite>Taking Calls like Waking up</cite> — jetzt erhältlich.</span>
+      </p>
+    </header>
 
-    <nav class="links">
-      <a href="https://open.spotify.com/intl-de/artist/7es2pR9BXJsFHcCfV70eAN?si=84Zt_RtiSHePOedkpUiuZQ" target="_blank"
-        rel="noopener">Spotify</a>
+    <nav class="links" aria-label="Listen and buy">
+      <a class="card" href="https://open.spotify.com/intl-de/artist/7es2pR9BXJsFHcCfV70eAN?si=84Zt_RtiSHePOedkpUiuZQ"
+        target="_blank" rel="me noopener">
+        <span class="card-title">Spotify</span>
+        <span class="card-note">
+          <span class="lang-en">Stream the album</span>
+          <span class="lang-de" lang="de">Album streamen</span>
+        </span>
+      </a>
 
-      <script>
-        //info for mobile users auch in deutsch
-        if (window.innerWidth < 768 && navigator.language === 'de-DE') {
-          document.write(`
-    Bitte öffnen Sie den Link in einem neuen Tab
-    <br> https://amzn.to/3V8mUe0  
-    <br> "Dies ist notwendig, da die Amazon-App keine Downloads unterstützt" <br> `);
-        }
+      <a class="card" href="https://amzn.to/3V8mUe0" target="_blank" rel="noopener">
+        <span class="card-title">MP3 Shop</span>
+        <span class="card-note">
+          <span class="lang-en">Buy the album on Amazon</span>
+          <span class="lang-de" lang="de">Album bei Amazon kaufen</span>
+        </span>
+      </a>
 
-        if (window.innerWidth < 768 && navigator.language !== 'de-DE') {
-          document.write(`
-    Please Open the link in a new tab 
-    <br> https://amzn.to/3V8mUe0  
-    <br> "This is needed because the Amazon app dosn't support downloads" <br> `);
-        }
-
-
-      </script>
-      <a href="https://amzn.to/3V8mUe0" target="_blank" rel="noopener">MP3 Soundfile Shop</a>
-
-      <script>
-        if (navigator.language === 'de-DE') {
-          document.write(`
-            <iframe data-w-type="embedded" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://1uppv.mjt.lu/wgt/1uppv/09no/form?c=975d23e1" width="100%" style="height: 0;"></iframe>
-            <script type="text/javascript" src="https://app.mailjet.com/pas-nc-embedded-v1.js"><\/script>
-          `);
-        }
-      </script>
-
-      <script>
-        if (navigator.language !== 'de-DE') {
-          document.write(`
-            <iframe data-w-type="embedded" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://1uppv.mjt.lu/wgt/1uppv/09h6/form?c=f548bfc6" width="100%" style="height: 0;"></iframe>
-            <script type="text/javascript" src="https://app.mailjet.com/pas-nc-embedded-v1.js"><\/script>
-          `);
-        }
-      </script>
-
-
+      <p class="mobile-note">
+        <span class="lang-en">Open the link in a new tab — the Amazon app doesn’t support downloads.
+          <a href="https://amzn.to/3V8mUe0" target="_blank" rel="noopener">amzn.to/3V8mUe0</a></span>
+        <span class="lang-de" lang="de">Bitte den Link in einem neuen Tab öffnen — die Amazon-App unterstützt keine
+          Downloads.
+          <a href="https://amzn.to/3V8mUe0" target="_blank" rel="noopener">amzn.to/3V8mUe0</a></span>
+      </p>
     </nav>
+
+    <section class="newsletter" aria-labelledby="newsletter-title">
+      <h2 id="newsletter-title" class="lang-en">Newsletter</h2>
+      <h2 class="lang-de" lang="de">Newsletter</h2>
+
+      <p class="newsletter-note lang-en">New releases and nothing else.</p>
+      <p class="newsletter-note lang-de" lang="de">Neue Releases, sonst nichts.</p>
+
+      <div class="lang-en">
+        <iframe class="mj-form" data-w-type="embedded" title="Newsletter signup" loading="lazy" frameborder="0"
+          scrolling="no" marginheight="0" marginwidth="0" src="https://1uppv.mjt.lu/wgt/1uppv/09h6/form?c=f548bfc6"
+          width="100%" style="height: 0;"></iframe>
+      </div>
+      <div class="lang-de" lang="de">
+        <iframe class="mj-form" data-w-type="embedded" title="Newsletter-Anmeldung" loading="lazy" frameborder="0"
+          scrolling="no" marginheight="0" marginwidth="0" src="https://1uppv.mjt.lu/wgt/1uppv/09no/form?c=975d23e1"
+          width="100%" style="height: 0;"></iframe>
+      </div>
+
+      <p class="fallback">
+        <span class="lang-en">Form not loading? <a
+            href="mailto:info@macer.me?subject=Newsletter">Subscribe by email</a>.</span>
+        <span class="lang-de" lang="de">Formular lädt nicht? <a
+            href="mailto:info@macer.me?subject=Newsletter">Per E-Mail anmelden</a>.</span>
+      </p>
+    </section>
   </main>
-  <div class="footer">
-    <a href="mailto:info@macer.me">info@macer.me</a>
-    <br />
-    © 2026 "MACER - Tim Oberle", All rights reserved.
-    <!--Warnung vor gefälschten E-mails kurz erklären-->
-    <br />
-    <br />
-    <div class="warning">
-      <p>On suspicions info@macer.me</p>
-    </div>
-  </div>
+
+  <footer class="footer">
+    <p><a href="mailto:info@macer.me">info@macer.me</a></p>
+
+    <p class="elsewhere">
+      <a href="https://tim-oberle.de/" rel="me">tim-oberle.de</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://open.spotify.com/intl-de/artist/7es2pR9BXJsFHcCfV70eAN?si=84Zt_RtiSHePOedkpUiuZQ" rel="me"
+        target="_blank">Spotify</a>
+    </p>
+
+    <p class="copyright">© <span id="year">2026</span> MACER — Tim Oberle</p>
+
+    <p class="warning">
+      <span class="lang-en">I only ever write from info@macer.me — anything else is a fake.</span>
+      <span class="lang-de" lang="de">Ich schreibe nur von info@macer.me — alles andere ist gefälscht.</span>
+    </p>
+  </footer>
+
+  <script>
+    (function () {
+      var lang = (navigator.language || 'en').toLowerCase();
+      if (lang.indexOf('de') === 0) {
+        document.documentElement.lang = 'de';
+      }
+      document.getElementById('year').textContent = new Date().getFullYear();
+    })();
+  </script>
+  <script type="text/javascript" src="https://app.mailjet.com/pas-nc-embedded-v1.js"></script>
 </body>
 
 </html>
