@@ -103,12 +103,6 @@ h1 {
   color: var(--muted);
 }
 
-.release cite {
-  font-style: normal;
-  color: var(--text);
-  font-weight: 500;
-}
-
 /* ---------- link cards ---------- */
 
 .links {
